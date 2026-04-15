@@ -21,6 +21,8 @@ setup(
     entry_points={
         'console_scripts': [
             'firstwalk = lab3.firstwalk:main',
+            'circle = lab3.exercise1:main',
+            'square = lab3.exercise2:main',
         ],
     },
 )
